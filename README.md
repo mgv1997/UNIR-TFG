@@ -13,7 +13,7 @@ El objetivo es evaluar si la incorporación de restricciones monotónicas permit
 
 ## Contenido del repositorio
 
-- Código completo del proceso de preparación de datos.
+- Código completo del diseño y proceso de preparación de datos.
 - Ingeniería de variables.
 - Entrenamiento y optimización de modelos.
 - Evaluación experimental.
@@ -34,15 +34,3 @@ Autor del dataset en Kaggle:
 - Somya Agarwal
 
 Este repositorio no reclama la propiedad del conjunto de datos. La versión empleada en este trabajo ha sido posteriormente preprocesada para adaptarla al problema de investigación desarrollado en el TFG.
-
-Entre otras tareas, se realizan:
-- Definición de la variable objetivo.
-- Eliminación de observaciones censuradas.
-- Eliminación de variables con *target leakage*.
-- Eliminación de variables endógenas.
-- Eliminación de variables no desplegables.
-- Ingeniería de variables.
-- Tratamiento de valores ausentes.
-- Winsorización de variables continuas.
-- Selección de variables.
-- Preparación final del conjunto de entrenamiento y prueba.

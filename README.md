@@ -11,8 +11,6 @@ Este proyecto estudia un problema de credit scoring mediante la comparación de 
 
 El objetivo es evaluar si la incorporación de restricciones monotónicas permite mantener un rendimiento predictivo competitivo mejorando al mismo tiempo la interpretabilidad, la coherencia económica y la gobernanza del modelo.
 
----
-
 ## Contenido del repositorio
 
 - Código completo del proceso de preparación de datos.
@@ -23,8 +21,6 @@ El objetivo es evaluar si la incorporación de restricciones monotónicas permit
 - Explicabilidad mediante SHAP.
 - Análisis contrafactual.
 - Material necesario para reproducir los experimentos.
-
----
 
 ## Dataset
 
